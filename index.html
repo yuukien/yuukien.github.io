@@ -227,8 +227,8 @@ onsubmit="let total=0;for(const input of this.querySelectorAll('input[type=file]
     <textarea name="ご依頼内容" rows="4" maxlength="3000" placeholder="剪定・伐採など、ご希望をお聞かせください。" required></textarea>
   </label>
 
-  <label>おおよその樹高（必須）
-    <select name="おおよその樹高" required>
+  <label>おおよその樹高（任意）
+    <select name="おおよその樹高"
       <option value="">選択してください</option>
             <option>3m以下</option>
       <option>6m以下（2階屋根より低い）</option>
@@ -236,8 +236,8 @@ onsubmit="let total=0;for(const input of this.querySelectorAll('input[type=file]
     </select>
   </label>
 
-  <label>依頼したい樹木の本数（任意）
-  <input type="number" name="樹木の本数" min="1" step="1" placeholder="分かる範囲でご入力ください">
+  <label>樹種と本数（任意）
+  <textarea name="樹種と本数" rows="3" maxlength="1000" placeholder="例：松１本、キンモクセイ２本など。樹種が分からない場合は、本数だけでも大丈夫です。"></textarea>
   </label>
 
   <label>庭木の写真１（任意）
