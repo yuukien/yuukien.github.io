@@ -64,6 +64,7 @@ header .contact-link{font-size:12px;padding:12px 8px}
       <a href="#area">対応エリア</a>
       <a href="#flow">ご相談から施工までの流れ</a>
       <a href="#contact">お問い合わせ</a>
+      <a href="#estimate">お見積もりフォーム</a>
       <a href="#top">トップへ戻る</a>
     </nav>
   </details>
@@ -195,7 +196,7 @@ header .contact-link{font-size:12px;padding:12px 8px}
 .request-form .form-help{font-size:13px;color:#51634f}
 </style>
 
-<form class="request-form"
+<form class="request-form" id="estimate"
 action="https://formsubmit.co/284.yuukien@gmail.com"
 method="POST" enctype="multipart/form-data"
 onsubmit="let total=0;for(const input of this.querySelectorAll('input[type=file]')){for(const file of input.files){total+=file.size}}if(total>10000000){alert('写真は合計10MB以内にしてください。枚数を減らすか、小さい写真を選んでください。');return false;}">
