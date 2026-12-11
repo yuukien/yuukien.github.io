@@ -37,24 +37,45 @@
 }
 </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "優樹園", "alternateName": "優樹園（ゆうきえん）", "url": "https://yuukien.github.io/"}</script>
-<style>.friendly-closing{text-align:center;padding:52px 0 58px;background:#fafaf6}.friendly-closing figure{max-width:880px;margin:0 auto}.friendly-closing img{display:block;width:100%;height:auto;border-radius:8px}.friendly-closing figcaption{margin-top:22px;font-size:clamp(18px,3.8vw,26px);font-weight:600;letter-spacing:.04em}@media(max-width:700px){.friendly-closing{padding:36px 0 42px}.friendly-closing figcaption{margin-top:18px}}</style></head><body><header><div class="wrap nav"><div class="brand"><small>庭師</small>優樹園</div><a class="contact-link" href="#contact">お問い合わせ</a></div></header><main><div class="wrap hero"><img alt="庭師による樹上剪定作業" src="images/hero.webp" width="726" height="1200" fetchpriority="high"/></div><h1 class="hero-line" style="margin:0">大和市の庭木剪定・植木屋<br/>優樹園（ゆうきえん）</h1><style>
+<style>.friendly-closing{text-align:center;padding:52px 0 58px;background:#fafaf6}.friendly-closing figure{max-width:880px;margin:0 auto}.friendly-closing img{display:block;width:100%;height:auto;border-radius:8px}.friendly-closing figcaption{margin-top:22px;font-size:clamp(18px,3.8vw,26px);font-weight:600;letter-spacing:.04em}@media(max-width:700px){.friendly-closing{padding:36px 0 42px}.friendly-closing figcaption{margin-top:18px}}</style></head><body><header>
+<style>
+header .nav{display:grid;grid-template-columns:44px 1fr auto;gap:12px;position:relative}
+header .brand{justify-self:center}
+.site-menu{margin:0;padding:0}
+.site-menu summary{display:flex;align-items:center;justify-content:center;width:44px;height:44px;cursor:pointer;list-style:none;font-size:28px;color:#214733}
+.site-menu summary::-webkit-details-marker{display:none}
+.site-menu-panel{position:absolute;left:0;right:0;top:100%;background:#fff;border:1px solid #ccd6c9;box-shadow:0 8px 20px #0002;padding:12px;max-height:70vh;overflow:auto}
+.site-menu-panel a{display:block;padding:14px 12px;color:#214733;text-decoration:none;border-bottom:1px solid #eee}
+@media(max-width:440px){
+header .nav{gap:8px}
+header .brand{font-size:24px}
+header .brand small{font-size:11px}
+header .contact-link{font-size:12px;padding:12px 8px}
+}
+</style>
+<div class="wrap nav">
+  <details class="site-menu">
+    <summary aria-label="目次メニュー">☰</summary>
+    <nav class="site-menu-panel" aria-label="ページ内目次" onclick="if(event.target.closest('a'))this.closest('details').open=false">
+      <a href="#works">施工事例</a>
+      <a href="#about">優樹園について</a>
+      <a href="#pruning-thoughts">剪定への想い</a>
+      <a href="#area">対応エリア</a>
+      <a href="#flow">ご相談から施工までの流れ</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+  </details>
+  <div class="brand"><small>庭師</small>優樹園</div>
+  <a class="contact-link" href="#contact">お問い合わせ</a>
+</div>
+</header><main><div class="wrap hero"><img alt="庭師による樹上剪定作業" src="images/hero.webp" width="726" height="1200" fetchpriority="high"/></div><h1 class="hero-line" style="margin:0">大和市の庭木剪定・植木屋<br/>優樹園（ゆうきえん）</h1><style>
 .page-menu{padding:24px 18px;max-width:760px;margin:0 auto 28px}
 .page-menu p{text-align:center;font-weight:600;margin:0 0 16px}
 .page-menu-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .page-menu a{display:flex;align-items:center;justify-content:center;min-height:52px;padding:10px;background:#f4f6f1;border:1px solid #ccd6c9;border-radius:6px;color:#214733;text-align:center;text-decoration:none;font-size:15px;line-height:1.5}
 #works,#about,#pruning-thoughts,#area,#flow,#contact{scroll-margin-top:100px}
 </style>
-<nav class="page-menu" aria-label="ページ内目次">
-  <p>ご覧になりたい項目をお選びください</p>
-  <div class="page-menu-links">
-    <a href="#works">施工事例</a>
-    <a href="#about">優樹園について</a>
-    <a href="#pruning-thoughts">剪定への想い</a>
-    <a href="#area">対応エリア</a>
-    <a href="#flow">ご相談から施工までの流れ</a>
-    <a href="#contact">お問い合わせ</a>
-  </div>
-</nav><section class="work" id="works"><div class="wrap"><h2 class="section-head">施工事例</h2><article class="case">
+<section class="work" id="works"><div class="wrap"><h2 class="section-head">施工事例</h2><article class="case">
 <h3 class="case-title">大和市｜クロマツの剪定・もみあげ</h3>
 <p class="case-detail">神奈川県大和市 S様</p>
 <p class="case-detail">クロマツ</p>
