@@ -85,20 +85,118 @@ header .contact-link{font-size:12px;padding:12px 8px}
 <div class="wrap">
 <h2 class="section-head">施工事例</h2>
 
-<nav aria-label="施工事例の樹種別目次" style="margin-bottom:32px;">
+<nav class="tree-picker" aria-label="施工事例の樹種切り替え">
   <p>樹種から施工事例を見る</p>
-  <ul>
-    <li><a href="#works-kuromatsu">クロマツ</a></li>
-    <li><a href="#works-mixed">ザクロ</a></li>
-<li><a href="#works-mixed">ツバキ</a></li>
-<li><a href="#works-mixed">ハナミズキ</a></li>
-    <li><a href="#works-yamaboushi">ヤマボウシ</a></li>
-    <li><a href="#works-konotegashiwa">コノテガシワ</a></li>
-    <li><a href="#works-kinmokusei">キンモクセイ</a></li>
-    <li><a href="#works-juneberry">ジューンベリー（伐採・抜根）</a></li>
-  </ul>
+  <div class="tree-buttons">
+    <button type="button" data-tree="all" aria-pressed="true">すべて</button>
+    <button type="button" data-tree="works-kuromatsu" aria-pressed="false">クロマツ</button>
+    <button type="button" data-tree="works-mixed" aria-pressed="false">ザクロ</button>
+    <button type="button" data-tree="works-mixed" aria-pressed="false">ツバキ</button>
+    <button type="button" data-tree="works-mixed" aria-pressed="false">ハナミズキ</button>
+    <button type="button" data-tree="works-yamaboushi" aria-pressed="false">ヤマボウシ</button>
+    <button type="button" data-tree="works-konotegashiwa" aria-pressed="false">コノテガシワ</button>
+    <button type="button" data-tree="works-kinmokusei" aria-pressed="false">キンモクセイ</button>
+    <button type="button" data-tree="works-juneberry" aria-pressed="false">ジューンベリー</button>
+  </div>
 </nav>
+<style>
+header {
+  z-index: 30;
+}
+#works {
+  scroll-margin-top: var(--site-header-height, 72px);
+}
+.tree-picker {
+  position: sticky;
+  top: var(--site-header-height, 72px);
+  z-index: 10;
+  background: #fff;
+  padding: 12px 8px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #c4d1c6;
+  box-shadow: 0 5px 12px #203b2410;
+}
+.tree-picker p {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+.tree-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.tree-buttons button {
+  font: inherit;
+  font-size: 14px;
+  padding: 9px 13px;
+  border: 1px solid #8aa592;
+  border-radius: 24px;
+  background: #fff;
+  color: #28543b;
+  cursor: pointer;
+}
+.tree-buttons button[aria-pressed="true"] {
+  background: #28543b;
+  color: #fff;
+}
+#works article[hidden] {
+  display: none !important;
+}
+@media (max-width: 700px) {
+  .tree-buttons button {
+    font-size: 13px;
+    padding: 8px 11px;
+  }
+}
+</style>
 
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const picker = document.querySelector('.tree-picker');
+  const header = document.querySelector('header');
+  const cards = [...document.querySelectorAll('#works article.case')];
+  const buttons = [...picker.querySelectorAll('[data-tree]')];
+
+  function updateHeaderHeight() {
+    const height = header.getBoundingClientRect().height;
+    document.documentElement.style.setProperty(
+      '--site-header-height', height + 'px'
+    );
+  }
+
+  updateHeaderHeight();
+  window.addEventListener('resize', updateHeaderHeight);
+
+  if ('ResizeObserver' in window) {
+    new ResizeObserver(updateHeaderHeight).observe(header);
+  }
+
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      const tree = button.dataset.tree;
+
+      cards.forEach(function (card) {
+        card.hidden = tree !== 'all' && card.id !== tree;
+      });
+
+      buttons.forEach(function (item) {
+        item.setAttribute(
+          'aria-pressed', String(item === button)
+        );
+      });
+
+      const top = picker.getBoundingClientRect().top
+        + window.scrollY
+        - header.getBoundingClientRect().height;
+
+      window.scrollTo({
+        top: Math.max(0, top),
+        behavior: 'instant'
+      });
+    });
+  });
+});
+</script>
 <article class="case" id="works-kuromatsu" style="scroll-margin-top:140px;">
 <h3 class="case-title">大和市｜クロマツの剪定・もみあげ</h3>
 <p class="case-detail">神奈川県大和市 S様</p>
