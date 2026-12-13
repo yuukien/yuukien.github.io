@@ -52,14 +52,34 @@ header .brand{font-size:24px}
 header .brand small{font-size:11px}
 header .contact-link{font-size:12px;padding:12px 8px}
 }
-</style>
+.site-menu .works-submenu>summary{
+  display:flex!important;
+  align-items:center;
+  padding:0!important;
+  list-style:none!important;
+}
+.works-submenu>summary::-webkit-details-marker{
+  display:none;
+}
+.works-submenu>summary>a{
+  flex:1;
+  border:0;
+}
+.works-submenu>summary>span{
+  display:grid;
+  place-items:center;
+  width:52px;
+  min-height:52px;
+  background:#edf3ee;
+  border-radius:5px;
+}</style>
 <div class="wrap nav">
   <details class="site-menu">
     <summary aria-label="目次メニュー">☰</summary>
     <nav class="site-menu-panel" aria-label="ページ内目次" onclick="if(event.target.closest('a'))this.closest('details').open=false">
       
       <details class="works-submenu">
-<summary>施工事例</summary>
+<summary><a href="#works">施工事例</a><span aria-label="樹種一覧を開閉">⌄</span></summary>
 <div class="species-links">
 <a href="#works-kuromatsu">クロマツ</a>
 <a href="#works-mixed">ザクロ</a>
