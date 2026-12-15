@@ -33,10 +33,14 @@ gap:12px;
 z-index:10;
 }
 .brand{
-font-size:28px;
-font-weight:bold;
-color:#214733;
+display:flex;
+align-items:center;
 text-decoration:none;
+}
+.brand img{
+width:120px;
+height:auto;
+display:block;
 }
 .button{
 display:inline-block;
@@ -109,7 +113,9 @@ color:#214733;
 </head>
 <body>
 <header>
-<a class="brand" href="/">優樹園</a>
+<a class="brand" href="/">
+  <img src="images/yuukien-logo.png" alt="庭師 優樹園">
+</a>
 <a class="button" href="/#contact">見積もりを依頼する</a>
 </header>
 
