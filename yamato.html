@@ -12,6 +12,7 @@
 * {
   box-sizing: border-box;
 }
+
 body {
   margin: 0;
   font-family: sans-serif;
@@ -19,33 +20,96 @@ body {
   background: #fafbf8;
   line-height: 1.9;
 }
+
+/* ヘッダー */
+
 header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 72px;
   background: #fff;
-  color: #284b36;
-  padding: 24px 20px;
-  text-align: center;
-  border-bottom: 2px solid #829b78;
+  border-bottom: 1px solid #ddd;
 }
-header a {
+
+.header-inner {
+  position: relative;
+  max-width: 1200px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-brand {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
   display: block;
-  text-decoration: none;
 }
+
 .header-logo {
   display: block;
-  width: 220px;
-  max-width: 80%;
+  width: clamp(110px, 25vw, 160px);
   height: auto;
-  margin: 0 auto 12px;
+  max-height: 54px;
+  object-fit: contain;
+  margin: 0;
 }
+
+.header-home {
+  color: #284b36;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.header-contact {
+  background: #284b36;
+  color: #fff;
+  padding: 9px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  header {
+    height: 64px;
+  }
+}
+
+@media (max-width: 390px) {
+  .header-inner {
+    padding: 0 8px;
+  }
+
+  .header-contact {
+    font-size: 10px;
+    padding: 8px 6px;
+  }
+
+  .header-home {
+    font-size: 12px;
+  }
+}
+
+/* メイン */
+
 main {
   max-width: 900px;
   margin: auto;
   padding: 24px 16px;
 }
+
 h1 {
   font-size: 26px;
   color: #284b36;
 }
+
 h2 {
   font-size: 22px;
   color: #284b36;
@@ -53,6 +117,9 @@ h2 {
   padding-bottom: 8px;
   margin-top: 40px;
 }
+
+/* 施工事例 */
+
 .case {
   background: white;
   border: 1px solid #dce5d9;
@@ -60,25 +127,30 @@ h2 {
   padding: 16px;
   margin: 20px 0;
 }
+
 .case h3 {
   margin: 0 0 8px;
   color: #284b36;
   font-size: 21px;
 }
+
 .location {
   color: #666;
   font-size: 14px;
   margin: 0 0 16px;
 }
+
 .photos {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 8px;
 }
+
 figure {
   margin: 0;
   min-width: 0;
 }
+
 figcaption {
   font-size: 12px;
   text-align: center;
@@ -86,6 +158,7 @@ figcaption {
   margin-bottom: 6px;
   color: #284b36;
 }
+
 .photos img {
   display: block;
   width: 100%;
@@ -94,10 +167,14 @@ figcaption {
   background: #f3f5f1;
   border-radius: 4px;
 }
+
 .case a {
   color: #356b43;
   font-weight: bold;
 }
+
+/* お問い合わせ */
+
 .button {
   display: block;
   background: #284b36;
@@ -109,6 +186,9 @@ figcaption {
   text-decoration: none;
   font-weight: bold;
 }
+
+/* フッター */
+
 footer {
   text-align: center;
   padding: 24px;
@@ -121,12 +201,23 @@ footer {
 <body>
 
 <header>
-<a href="./">
-<img src="images/yuukien-logo.png"
-alt="優樹園"
-class="header-logo">
-</a>
-<div>神奈川県大和市の植木屋</div>
+  <div class="header-inner">
+
+    <a class="header-home" href="./">
+      ホーム
+    </a>
+
+    <a class="header-brand" href="./">
+      <img src="images/yuukien-logo.png"
+           alt="庭師 優樹園"
+           class="header-logo">
+    </a>
+
+    <a class="header-contact" href="./#contact">
+      ご依頼・お見積もり
+    </a>
+
+  </div>
 </header>
 
 <main>
@@ -135,7 +226,7 @@ class="header-logo">
 
 <p>
 優樹園は神奈川県大和市を拠点に、
-庭木の剪定・伐採などを行う植木屋です。
+庭木の剪定・伐採・抜根などを行う植木屋です。
 樹木本来の個性を大切にしながら、
 お庭の環境やお客様のご希望に合わせた
 お手入れをご提案いたします。
