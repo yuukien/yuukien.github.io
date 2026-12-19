@@ -186,7 +186,34 @@ footer {
     padding: 12px 8px;
   }
 }
-</style>
+/* ヘッダーのサイズ統一 */
+.header-inner {
+  height: 64px;
+  padding: 8px 18px;
+  display: grid;
+  grid-template-columns: 44px 1fr auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.header-brand {
+  position: static;
+  transform: none;
+  justify-self: center;
+  width: clamp(110px, 32vw, 160px);
+}
+
+.header-logo {
+  width: 100%;
+  height: auto;
+}
+
+.header-contact {
+  font-size: 12px;
+  padding: 12px 8px;
+  border-radius: 4px;
+  line-height: 1.9;
+  }</style>
 </head>
 
 <body>
