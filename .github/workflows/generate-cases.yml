@@ -1,18 +1,23 @@
-name: Generate case pages
+
+name: Generate and deploy site
+
 on:
   push:
     branches:
       - main
-    paths:
-      - 'data/cases.json'
-      - 'scripts/generate_cases.py'
-      - '.github/workflows/generate-cases.yml'
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
-  generate:
+  build:
     runs-on: ubuntu-latest
 
     steps:
@@ -25,12 +30,30 @@ jobs:
       - name: Generate HTML
         run: python scripts/generate_cases.py
 
-      - name: Save generated pages
+      - name: Prepare site
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html yamato.html kinmokusei.html
-          if ! git diff --cached --quiet; then
-            git commit -m "Update case pages automatically"
-            git push origin HEAD:main
-          fi
+          mkdir -p _site
+          cp *.html _site/
+          cp *.xml _site/
+          cp robots.txt _site/
+          cp -r images _site/
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy site
+        id: deployment
+        uses: actions/deploy-pages@v4
