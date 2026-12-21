@@ -1,0 +1,34 @@
+[
+  {
+    "id": "yamato-h-kinmokusei",
+    "city": "大和市",
+    "region": "yamato",
+    "location": "神奈川県大和市 H様",
+    "species": ["キンモクセイ"],
+    "species_slug": ["kinmokusei"],
+    "title": "キンモクセイの剪定",
+    "request": "花を楽しみながら、樹形をコンパクトにしたいとのご依頼でした。",
+    "summary": "刈込剪定から自然剪定へ切り替え、翌年の花芽がつく枝を活かしながら、懐の芽吹きを促す透かし剪定を行いました。",
+    "description": [
+      "これまで刈込剪定で管理されていたキンモクセイを、自然な枝ぶりを活かした透かし剪定へと移行しました。",
+      "花が咲き終えた頃に、翌年の花芽がつく枝を活かしながら、来春、懐に新芽が芽吹くよう透かし剪定を施しました。"
+    ],
+    "maintenance": [
+      "毎年少しずつ若い枝へ切り替え、樹木の若返りを図りながら、徐々にコンパクトな樹形へと仕立てていきます。",
+      "一度の剪定で完成させるのではなく、樹木の成長に合わせて長期的に管理していくことを大切にしています。"
+    ],
+    "photos": [
+      {
+        "label": "BEFORE｜施工前",
+        "src": "images/yamato-kinmokusei-before.jpg",
+        "alt": "大和市 H様邸 キンモクセイの剪定前"
+      },
+      {
+        "label": "AFTER｜施工後",
+        "src": "images/yamato-kinmokusei-After.jpg",
+        "alt": "大和市 H様邸 キンモクセイの透かし剪定後"
+      }
+    ],
+    "detail_url": "kinmokusei.html"
+  }
+]
