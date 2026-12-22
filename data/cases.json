@@ -289,12 +289,14 @@
     "city": "綾瀬市",
     "region": "ayase",
     "location": "神奈川県綾瀬市 E様",
-        "species": [
+            "species": [
       "ハナミズキ",
+      "伐採",
       "抜根"
     ],
     "species_slug": [
       "hanamizuki",
+      "bassai",
       "bakkon"
     ],
     "title": "枯損木の伐採・抜根",
@@ -669,12 +671,14 @@
     "city": "綾瀬市",
     "region": "ayase",
     "location": "神奈川県綾瀬市 E様",
-        "species": [
+            "species": [
       "ジューンベリー",
+      "伐採",
       "抜根"
     ],
     "species_slug": [
       "juneberry",
+      "bassai",
       "bakkon"
     ],
     "title": "ジューンベリーの伐採・抜根",
@@ -860,8 +864,8 @@
     "city": "横浜市瀬谷区",
     "region": "yokohama",
     "location": "神奈川県横浜市瀬谷区 O様",
-    "species": [],
-    "species_slug": [],
+        "species": ["伐採"],
+    "species_slug": ["bassai"],
     "title": "空き地の樹木伐採",
     "description": [
       "空き地に生育していた樹木のうち、ご指定いただいた2本の伐採を行いました。",
