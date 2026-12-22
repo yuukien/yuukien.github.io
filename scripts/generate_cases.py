@@ -24,8 +24,19 @@ def regional(c):
  return f'<{tag} class="case"><h3>{e(c.get("region_title",c["title"]))}</h3>'+ps([c['location']],'location')+photos(c['photos'])+ps(c.get('region_summary',[c.get('summary','')]))+links(c)+f'</{tag}>'
 def detail(c,slug):
  d=c.get('details',{}).get(slug,{}); shared=len(c['species'])>1 and not d.get('photos'); heading=d.get('heading',c['city']+'｜'+c['title']); anchor=d.get('anchor','case-'+c['id']); return f'<section id="{e(anchor)}"><h2>{e(heading)}</h2>'+ps([c['location']])+photos(d.get('photos',c['photos']),shared=shared)+'<h3>施工内容</h3>'+ps(d.get('paragraphs',body(c)))+f'<p><a class="back" href="/{e(c["region"])}.html">{e(c["city"])}のその他の施工事例を見る →</a></p></section>'
+
+def species_info(slug):
+ path=ROOT/'data/species.json'
+ if not path.exists():return ''
+ data=json.loads(path.read_text(encoding='utf-8'))
+ return ''.join(
+  f'<section><h2>{e(s["heading"])}</h2>'+ps(s['paragraphs'])+'</section>'
+  for s in data.get(slug,[])
+ )
 def render(t,**values):
+ values.setdefault('SPECIES_INFO','')
  return re.sub(r'\{\{([A-Z_]+)\}\}',lambda m:values[m[1]],t)
+
 cases=sorted(json.loads(read('data/cases.json')),key=lambda c:(not bool(c['species']),c.get('order',999999))); ids=set(); anchors=set(); groups=defaultdict(list); regions=defaultdict(list); names={}; menu={}; updates={}
 for c in cases:
  assert c['id'] not in ids;ids.add(c['id']);anchor=c.get('anchor','works-'+c['id']);assert anchor not in anchors;anchors.add(anchor)
@@ -40,10 +51,13 @@ for name in ['草刈','伐採','抜根']:
 updates['index.html']=render(read('templates/pages/index.html'),MENU='\n'.join(f'<a href="#{e(a)}">{e(n)}</a>' for n,a in menu.items()),CASES='\n'.join(map(home,cases)))
 for region,cs in regions.items():updates[region+'.html']=render(read('templates/pages/'+region+'.html'),CASES='\n'.join(map(regional,sorted(cs,key=lambda c:c.get('region_order',1000+c.get('order',0))))))
 for slug,cs in groups.items():
+ f=slug+'.html'; path='templates/pages/'+f; 
+for slug,cs in groups.items():
  f=slug+'.html'; path='templates/pages/'+f; content='\n'.join(detail(c,slug) for c in cs); name=names[slug]
  if (ROOT/path).exists():updates[f]=render(read(path),CASES=content)
  else:
-  title=name+'の施工事例｜庭師 優樹園';updates[f]=render(read('templates/species.html'),TITLE=e(title),DESCRIPTION=e(name+'の施工事例を写真とともにご紹介します。'),CANONICAL=e(BASE+f),OG_IMAGE=e(BASE+cs[0]['photos'][-1]['src']),SPECIES=e(name),HEADING=e(name+'の施工事例'),CASES=content)
+  title=name+'の施工事例｜庭師 優樹園';updates[f]=render(read('templates/species.html'),TITLE=e(title),DESCRIPTION=e(name+'の施工事例を写真とともにご紹介します。'),CANONICAL=e(BASE+f),OG_IMAGE=e(BASE+cs[0]['photos'][-1]['src']),SPECIES=e(name),HEADING=e(name+'の施工事例'),CASES=content,SPECIES_INFO=species_info(slug))
+
 ns='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',ns);root=ET.Element('{'+ns+'}urlset')
 for f in sorted(updates):ET.SubElement(ET.SubElement(root,'{'+ns+'}url'),'{'+ns+'}loc').text=BASE+('' if f=='index.html' else f)
 ET.indent(root);updates['sitemap.xml']='<?xml version="1.0" encoding="UTF-8"?>\n'+ET.tostring(root,encoding='unicode')+'\n'
