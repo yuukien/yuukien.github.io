@@ -252,10 +252,38 @@ new_cases = [
 
 index = read("index.html")
 
+tsubaki_cases = [
+    c for c in new_cases
+    if c["species"] == ["ツバキ"]
+]
+
+other_cases = [
+    c for c in new_cases
+    if c["species"] != ["ツバキ"]
+]
+
 index = replace_block(
     index,
     "CASES",
-    "\n\n".join(home_case(c) for c in new_cases)
+    "\n\n".join(home_case(c) for c in other_cases)
+)
+index = re.sub(
+    r'<!-- AUTO-TSUBAKI-START -->.*?<!-- AUTO-TSUBAKI-END -->',
+    '',
+    index,
+    flags=re.S
+)
+index = replace_once(
+    index,
+    r'<article\b[^>]*id="works-mixed"[^>]*>.*?</article>',
+    re.search(
+        r'<article\b[^>]*id="works-mixed"[^>]*>.*?</article>',
+        index,
+        flags=re.S
+    ).group(0)
+        + "\n<!-- AUTO-TSUBAKI-START -->\n"
+    + "\n\n".join(home_case(c) for c in tsubaki_cases)
+    + "\n<!-- AUTO-TSUBAKI-END -->"
 )
 
 
