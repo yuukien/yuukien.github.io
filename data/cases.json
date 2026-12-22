@@ -1,101 +1,265 @@
 [
   {
-    "id": "yamato-h-kinmokusei",
+    "id": "kuromatsu",
+    "anchor": "works-kuromatsu",
     "city": "大和市",
     "region": "yamato",
-    "location": "神奈川県大和市 H様",
-    "species": ["キンモクセイ"],
-    "species_slug": ["kinmokusei"],
-    "title": "キンモクセイの剪定",
-    "request": "花を楽しみながら、樹形をコンパクトにしたいとのご依頼でした。",
-    "summary": "刈込剪定から自然剪定へ切り替え、翌年の花芽がつく枝を活かしながら、懐の芽吹きを促す透かし剪定を行いました。",
-    "description": [
-      "これまで刈込剪定で管理されていたキンモクセイを、自然な枝ぶりを活かした透かし剪定へと移行しました。",
-      "花が咲き終えた頃に、翌年の花芽がつく枝を活かしながら、来春、懐に新芽が芽吹くよう透かし剪定を施しました。"
+    "location": "神奈川県大和市 S様",
+    "species": [
+      "クロマツ"
     ],
-    "maintenance": [
-      "毎年少しずつ若い枝へ切り替え、樹木の若返りを図りながら、徐々にコンパクトな樹形へと仕立てていきます。",
-      "一度の剪定で完成させるのではなく、樹木の成長に合わせて長期的に管理していくことを大切にしています。"
+    "species_slug": [
+      "kuromatsu"
+    ],
+    "title": "クロマツの冬季剪定・もみあげ",
+    "description": [
+      "垂れ下がった枝を取り除き、すっきりさせたいとのご依頼でした。上向きに伸びる枝を活かしながら、樹形を整え直しました。"
     ],
     "photos": [
       {
-        "label": "BEFORE｜施工前",
-        "src": "images/yamato-kinmokusei-before.jpg",
-        "alt": "大和市 H様邸 キンモクセイの剪定前"
+        "src": "images/20261128_115801_exported_2850~2.jpg",
+        "alt": "クロマツの剪定・もみあげ前",
+        "label": "BEFORE｜施工前"
       },
       {
-        "label": "AFTER｜施工後",
-        "src": "images/yamato-kinmokusei-After.jpg",
-        "alt": "大和市 H様邸 キンモクセイの透かし剪定後"
+        "src": "images/20261203_111858_exported_9594~3.jpg",
+        "alt": "クロマツの剪定・もみあげ後",
+        "label": "AFTER｜施工後"
       }
     ],
-    "detail_url": "kinmokusei.html"
+    "summary": "垂れ下がった枝を取り除き、すっきりさせたいとのご依頼でした。上向きに伸びる枝を活かしながら、樹形を整え直しました。",
+    "menu_label": "クロマツ(冬季剪定・もみあげ)",
+    "details": {
+      "kuromatsu": {
+        "photos": [
+          {
+            "src": "images/20261128_115801_exported_2850~2.jpg",
+            "alt": "神奈川県大和市 クロマツの冬季剪定前",
+            "label": "BEFORE｜施工前"
+          },
+          {
+            "src": "images/20261203_111858_exported_9594~3.jpg",
+            "alt": "神奈川県大和市 クロマツの冬季剪定・もみあげ後",
+            "label": "AFTER｜施工後"
+          }
+        ],
+        "paragraphs": [
+          "垂れ下がった枝を取り除き、すっきりさせたいとのご依頼でした。",
+          "上向きに伸びる枝を活かしながら、樹形を整え直しました。"
+        ]
+      }
+    },
+    "order": 0
   },
   {
-    "id": "ayase-n-sakura",
-    "city": "綾瀬市",
-    "region": "ayase",
-    "location": "神奈川県綾瀬市 N様",
-    "species": ["サクラ"],
-    "species_slug": ["sakura"],
-    "title": "サクラの縮小剪定",
-    "request": "大きく育ったサクラの樹高を低くしてほしいとのご依頼でした。",
-    "summary": "翌年も花を楽しんでいただけるよう、花芽に配慮しながら縮小剪定を行いました。",
-    "description": [
-      "大きく伸びた枝を整理し、樹高を抑える縮小剪定を行いました。",
-      "翌年も花を楽しんでいただけるよう、花芽をできる限り残しながら、可能な位置まで切り戻しました。"
+    "id": "mochinoki",
+    "anchor": "works-mochinoki",
+    "city": "大和市",
+    "region": "yamato",
+    "location": "神奈川県大和市 S様",
+    "species": [
+      "モチノキ"
     ],
-    "maintenance": [],
+    "species_slug": [
+      "mochinoki"
+    ],
+    "title": "モチノキの剪定",
+    "description": [
+      "玉散らしの形に整えられていた枝をほぐし、枝ぶりを活かした自然な透かし剪定を行いました。"
+    ],
     "photos": [
       {
-        "label": "BEFORE｜施工前",
-        "src": "images/ayase-n-sakura-before.jpg",
-        "alt": "綾瀬市 N様邸 サクラの縮小剪定前"
+        "src": "images/yamato-s-mochinoki-before.webp",
+        "alt": "大和市 S様邸 モチノキの剪定前",
+        "label": "BEFORE｜施工前"
       },
       {
-        "label": "AFTER｜施工後",
-        "src": "images/ayase-n-sakura-after.jpg",
-        "alt": "綾瀬市 N様邸 サクラの縮小剪定後"
+        "src": "images/yamato-s-mochinoki-after.webp",
+        "alt": "大和市 S様邸 モチノキの透かし剪定後",
+        "label": "AFTER｜施工後"
       }
     ],
-    "detail_url": "sakura.html"
+    "summary": "玉散らしの形に整えられていた枝をほぐし、枝ぶりを活かした自然な透かし剪定を行いました。",
+    "region_order": 4,
+    "region_summary": [
+      "玉散らしの刈込剪定から自然剪定へ。若い枝葉を活かしながら、柔らかく自然な枝ぶりへと整えていきます。"
+    ],
+    "region_title": "モチノキの剪定",
+    "details": {
+      "mochinoki": {
+        "photos": [
+          {
+            "src": "images/yamato-s-mochinoki-before.webp",
+            "alt": "神奈川県大和市 モチノキの玉散らし仕立て 剪定前",
+            "label": "BEFORE | 施工前"
+          },
+          {
+            "src": "images/yamato-s-mochinoki-after.webp",
+            "alt": "神奈川県大和市 モチノキの自然な透かし剪定後",
+            "label": "AFTER | 施工後"
+          }
+        ],
+        "paragraphs": [
+          "玉散らしの形に整えられていた枝をほぐし、枝ぶりを活かした自然な透かし剪定を行いました。"
+        ]
+      }
+    },
+    "order": 10
   },
   {
-    "id": "ayase-n-kakinoki",
-    "city": "綾瀬市",
-    "region": "ayase",
-    "location": "神奈川県綾瀬市 N様",
-    "species": ["カキノキ"],
-    "species_slug": ["kakinoki"],
-    "title": "カキノキの縮小剪定",
-    "request": "大きく育ったカキノキの樹高を低くしてほしいとのご依頼でした。",
-    "summary": "翌年も実を楽しんでいただけるよう、実をつける枝に配慮しながら縮小剪定を行いました。",
-    "description": [
-      "上方へ大きく伸びた枝を整理し、樹高を抑える縮小剪定を行いました。",
-      "翌年の結実に配慮しながら、可能な位置まで枝を切り戻しました。"
+    "id": "arakashi",
+    "anchor": "works-arakashi",
+    "city": "大和市",
+    "region": "yamato",
+    "location": "神奈川県大和市 S様",
+    "species": [
+      "アラカシ"
     ],
-    "maintenance": [],
+    "species_slug": [
+      "arakashi"
+    ],
+    "title": "アラカシの剪定",
+    "description": [
+      "木への負担を抑えながら、樹形をコンパクトに整えました。"
+    ],
     "photos": [
       {
-        "label": "BEFORE｜施工前",
-        "src": "images/ayase-n-kakinoki-before.jpg",
-        "alt": "綾瀬市 N様邸 カキノキの縮小剪定前"
+        "src": "images/yamato-s-arakashi-before.webp",
+        "alt": "大和市 S様邸 アラカシの剪定前",
+        "label": "BEFORE｜施工前"
       },
       {
-        "label": "AFTER｜施工後",
-        "src": "images/ayase-n-kakinoki-after.jpg",
-        "alt": "綾瀬市 N様邸 カキノキの縮小剪定後"
+        "src": "images/yamato-s-arakashi-after.webp",
+        "alt": "大和市 S様邸 アラカシの剪定後",
+        "label": "AFTER｜施工後"
       }
     ],
-    "detail_url": "kakinoki.html"
+    "summary": "木への負担を抑えながら、樹形をコンパクトに整えました。",
+    "details": {
+      "arakashi": {
+        "photos": [
+          {
+            "src": "images/yamato-s-arakashi-before.webp",
+            "alt": "神奈川県大和市 大きく育ったアラカシの剪定前",
+            "label": "BEFORE | 施工前"
+          },
+          {
+            "src": "images/yamato-s-arakashi-after.webp",
+            "alt": "神奈川県大和市 コンパクトに整えたアラカシの剪定後",
+            "label": "AFTER | 施工後"
+          }
+        ],
+        "paragraphs": [
+          "大きく育ったアラカシを、木への負担を抑えながらコンパクトに整えました。"
+        ]
+      }
+    },
+    "order": 20
+  },
+  {
+    "id": "mokkoku",
+    "anchor": "works-mokkoku",
+    "city": "大和市",
+    "region": "yamato",
+    "location": "神奈川県大和市 S様",
+    "species": [
+      "モッコク"
+    ],
+    "species_slug": [
+      "mokkoku"
+    ],
+    "title": "モッコクの剪定",
+    "description": [
+      "内側の枯れ枝や絡み枝を取り除き、適度に枝を透かしました。\n    来春に芽吹く若い枝を活かしながら、段階的に樹形を整えていきます。"
+    ],
+    "photos": [
+      {
+        "src": "images/yamato-s-mokkoku-before.webp",
+        "alt": "大和市 S様邸 モッコクの剪定前",
+        "label": "BEFORE｜施工前"
+      },
+      {
+        "src": "images/yamato-s-mokkoku-after.webp",
+        "alt": "大和市 S様邸 モッコクの剪定後",
+        "label": "AFTER｜施工後"
+      }
+    ],
+    "summary": "内側の枯れ枝や絡み枝を取り除き、適度に枝を透かしました。\n    来春に芽吹く若い枝を活かしながら、段階的に樹形を整えていきます。",
+    "order": 30
+  },
+  {
+    "id": "mixed",
+    "anchor": "works-mixed",
+    "city": "座間市",
+    "region": "zama",
+    "location": "神奈川県座間市 T様",
+    "species": [
+      "ザクロ",
+      "ツバキ",
+      "ハナミズキ"
+    ],
+    "species_slug": [
+      "zakuro",
+      "tsubaki",
+      "hanamizuki"
+    ],
+    "title": "ザクロ・ツバキ・ハナミズキの剪定",
+    "description": [
+      "大きくなりすぎた庭木を、小さく整えたいとのご依頼でした。枝を適度に透かしながら切り戻し剪定を行い、大きさと形を整えました。"
+    ],
+    "photos": [
+      {
+        "src": "images/case-t-before.webp",
+        "alt": "座間市のザクロ・ツバキ・ハナミズキの剪定前",
+        "label": "BEFORE｜施工前"
+      },
+      {
+        "src": "images/case-t-after.webp",
+        "alt": "座間市のザクロ・ツバキ・ハナミズキの剪定後",
+        "label": "AFTER｜施工後"
+      }
+    ],
+    "summary": "大きくなりすぎた庭木を、小さく整えたいとのご依頼でした。枝を適度に透かしながら切り戻し剪定を行い、大きさと形を整えました。",
+    "region_order": 0,
+    "region_summary": [
+      "大きくなりすぎた庭木を、小さく整えたいとのご依頼でした。枝を適度に透かしながら切り戻し剪定を行い、大きさと形を整えました。",
+      "ツバキは枝葉を適度に透かすことで、樹木の内側まで光や風が通るように整え、害虫が発生しにくい環境づくりを図りました。",
+      "ハナミズキは伸びすぎた枝を整理し、樹形をコンパクトに整えました。"
+    ],
+    "region_title": "ザクロ・ツバキ・ハナミズキの剪定",
+    "details": {
+      "hanamizuki": {
+        "photos": [
+          {
+            "src": "images/zama-t-hanamizuki-before.webp",
+            "alt": "神奈川県座間市 大きくなりすぎたハナミズキの剪定前",
+            "label": "BEFORE | 施工前"
+          },
+          {
+            "src": "images/zama-t-hanamizuki-after.webp",
+            "alt": "神奈川県座間市 ハナミズキの縮小・透かし剪定後",
+            "label": "AFTER | 施工後"
+          }
+        ],
+        "paragraphs": [
+          "大きく伸びて乱れていた樹形を、自然な枝ぶりを活かしながらコンパクトに整えました。",
+          "混み合った枝を間引き、樹冠の内部にも光や風が入るよう、透かし剪定を行いました。"
+        ]
+      }
+    },
+    "order": 40
   },
   {
     "id": "ayase-n-tsubaki",
     "city": "綾瀬市",
     "region": "ayase",
     "location": "神奈川県綾瀬市 N様",
-    "species": ["ツバキ"],
-    "species_slug": ["tsubaki"],
+    "species": [
+      "ツバキ"
+    ],
+    "species_slug": [
+      "tsubaki"
+    ],
     "title": "ツバキの縮小剪定",
     "request": "樹形を小さくし、室内への日当たりを確保してほしいとのご依頼でした。",
     "summary": "長年の刈込剪定によって入り組んだ枝を整理し、花芽をできる限り残しながら、樹木の内側から整え直しました。",
@@ -116,6 +280,588 @@
         "alt": "綾瀬市 N様邸 ツバキの縮小剪定後"
       }
     ],
-    "detail_url": "tsubaki.html"
+    "anchor": "works-ayase-n-tsubaki",
+    "order": 50
+  },
+  {
+    "id": "hanamizuki-removal",
+    "anchor": "works-hanamizuki-removal",
+    "city": "綾瀬市",
+    "region": "ayase",
+    "location": "神奈川県綾瀬市 E様",
+    "species": [
+      "ハナミズキ"
+    ],
+    "species_slug": [
+      "hanamizuki"
+    ],
+    "title": "枯損木の伐採・抜根",
+    "description": [
+      "玄関前の枯損木（ハナミズキ）の伐採・抜根を行いました。",
+      "インターホン等の配線が地中に埋設されている可能性があるため、周囲の設備に十分注意しながら、慎重に手作業で根を掘り起こしました。"
+    ],
+    "photos": [
+      {
+        "src": "images/ayase-hanamizuki-before.webp",
+        "alt": "綾瀬市 枯損木の伐採・抜根前",
+        "label": "BEFORE｜施工前"
+      },
+      {
+        "src": "images/ayase-hanamizuki-after.webp",
+        "alt": "綾瀬市 枯損木の伐採・抜根後",
+        "label": "AFTER｜施工後"
+      }
+    ],
+    "summary": "玄関前の枯損木（ハナミズキ）の伐採・抜根を行いました。 インターホン等の配線が地中に埋設されている可能性があるため、周囲の設備に十分注意しながら、慎重に手作業で根を掘り起こしました。",
+    "region_order": 1,
+    "region_summary": [
+      "玄関前の枯損木（ハナミズキ）の伐採・抜根を行いました。",
+      "インターホン等の配線が地中に埋設されている可能性があるため、周囲の設備に十分注意しながら、慎重に手作業で根を掘り起こしました。"
+    ],
+    "region_title": "枯損木の伐採・抜根",
+    "details": {
+      "hanamizuki": {
+        "photos": [
+          {
+            "src": "images/ayase-hanamizuki-before.webp",
+            "alt": "神奈川県綾瀬市 枯損したハナミズキの伐採・抜根前",
+            "label": "BEFORE | 施工前"
+          },
+          {
+            "src": "images/ayase-hanamizuki-after.webp",
+            "alt": "神奈川県綾瀬市 ハナミズキの伐採・抜根後",
+            "label": "AFTER | 施工後"
+          }
+        ],
+        "paragraphs": [
+          "玄関前の枯損木（ハナミズキ）の伐採・抜根を行いました。",
+          "インターホン等の配線が地中に埋設されている可能性があるため、周囲の設備に十分注意しながら、慎重に手作業で根を掘り起こしました。"
+        ]
+      }
+    },
+    "order": 60
+  },
+  {
+    "id": "y-garden",
+    "anchor": "works-y-garden",
+    "city": "座間市",
+    "region": "zama",
+    "location": "神奈川県座間市 Y様",
+    "species": [
+      "ザクロ",
+      "サザンカ",
+      "マキ",
+      "ツゲ",
+      "ゴヨウマツ"
+    ],
+    "species_slug": [
+      "zakuro",
+      "sazanka",
+      "maki",
+      "tsuge",
+      "goyomatsu"
+    ],
+    "title": "ザクロ・サザンカ・マキ・ ツゲ・ゴヨウマツの剪定",
+    "description": [
+      "ザクロは、過去の強剪定の影響で勢いの強い枝が多く発生し、樹形が乱れていました。不要な枝を整理し、今後の樹形を見据えて主枝の再形成を行いました。",
+      "サザンカとマキは、これまで刈り込みで管理されていたため、今回は木の内側まで手を入れ、枯れ枝や混み合った枝を取り除きました。"
+    ],
+    "photos": [
+      {
+        "src": "images/庭木剪定_施工前.webp",
+        "alt": "座間市 Y様邸 庭木の剪定前",
+        "label": "BEFORE｜施工前"
+      },
+      {
+        "src": "images/庭木剪定_施工後.webp",
+        "alt": "座間市 Y様邸 庭木の剪定後",
+        "label": "施工写真"
+      }
+    ],
+    "summary": "ザクロは、過去の強剪定の影響で勢いの強い枝が多く発生し、樹形が乱れていました。不要な枝を整理し、今後の樹形を見据えて主枝の再形成を行いました。 サザンカとマキは、これまで刈り込みで管理されていたため、今回は木の内側まで手を入れ、枯れ枝や混み合った枝を取り除きました。",
+    "region_order": 1,
+    "region_summary": [
+      "ザクロは、過去の強剪定の影響で勢いの強い枝が多く発生し、樹形が乱れていました。不要な枝を整理し、今後の樹形を見据えて主枝の再形成を行いました。",
+      "サザンカとマキは、これまで刈り込みで管理されていたため、今回は木の内側まで手を入れ、枯れ枝や混み合った枝を取り除きました。"
+    ],
+    "region_title": "ザクロ・サザンカ・マキ・ツゲ・ゴヨウマツの剪定",
+    "order": 70
+  },
+  {
+    "id": "shimatoneriko",
+    "anchor": "works-shimatoneriko",
+    "city": "大和市",
+    "region": "yamato",
+    "location": "神奈川県大和市 S様",
+    "species": [
+      "シマトネリコ"
+    ],
+    "species_slug": [
+      "shimatoneriko"
+    ],
+    "title": "シマトネリコの剪定",
+    "description": [
+      "２階の屋根を越えるほど大きくなったシマトネリコを、２階のベランダの手すりと同じくらいの高さに整えたいとのご要望でした。",
+      "ご希望の高さを意識しながら、木の内側で絡み合った枝を間引き、風になびくしなやかな枝が育つように剪定しました。"
+    ],
+    "photos": [
+      {
+        "src": "images/shimatoneriko-before.webp",
+        "alt": "大和市 S様邸 シマトネリコの剪定前",
+        "label": "BEFORE｜施工前"
+      },
+      {
+        "src": "images/shimatoneriko-after.webp",
+        "alt": "大和市 S様邸 シマトネリコの剪定後",
+        "label": "AFTER｜施工後"
+      }
+    ],
+    "summary": "２階の屋根を越えるほど大きくなったシマトネリコを、２階のベランダの手すりと同じくらいの高さに整えたいとのご要望でした。 ご希望の高さを意識しながら、木の内側で絡み合った枝を間引き、風になびくしなやかな枝が育つように剪定しました。",
+    "region_order": 2,
+    "region_summary": [
+      "大きく育ったシマトネリコを、お客様のご希望に合わせて、2階のベランダの手すり程度の高さに抑える剪定を行いました。"
+    ],
+    "region_title": "シマトネリコの剪定",
+    "details": {
+      "shimatoneriko": {
+        "photos": [
+          {
+            "src": "images/shimatoneriko-before.webp",
+            "alt": "神奈川県大和市 シマトネリコの剪定前",
+            "label": "BEFORE | 施工前"
+          },
+          {
+            "src": "images/shimatoneriko-after.webp",
+            "alt": "神奈川県大和市 シマトネリコの剪定後",
+            "label": "AFTER | 施工後"
+          }
+        ],
+        "paragraphs": [
+          "大きく育ったシマトネリコを、2階のベランダの手すり程度の高さに抑えたいとのご依頼でした。"
+        ]
+      }
+    },
+    "order": 80
+  },
+  {
+    "id": "yamaboushi",
+    "anchor": "works-yamaboushi",
+    "city": "大和市",
+    "region": "yamato",
+    "location": "神奈川県大和市 S様",
+    "species": [
+      "ヤマボウシ"
+    ],
+    "species_slug": [
+      "yamaboushi"
+    ],
+    "title": "ヤマボウシの剪定",
+    "description": [
+      "西日を遮る枝を残しながら、庭木を整えたいとのご依頼でした。",
+      "直接木に登り、日陰をつくる懐の枝を残しながら、骨格となる太い枝を切り戻しました。",
+      "西日を遮る役割を保つように心がけなが ら、全体の樹形を整えました。"
+    ],
+    "photos": [
+      {
+        "src": "images/case-s-before.webp",
+        "alt": "大和市のヤマボウシの剪定前",
+        "label": "BEFORE｜施工前"
+      },
+      {
+        "src": "images/case-s-after.webp",
+        "alt": "大和市のヤマボウシの剪定後",
+        "label": "AFTER｜施工後"
+      }
+    ],
+    "summary": "西日を遮る枝を残しながら、庭木を整えたいとのご依頼でした。 直接木に登り、日陰をつくる懐の枝を残しながら、骨格となる太い枝を切り戻しました。 西日を遮る役割を保つように心がけなが ら、全体の樹形を整えました。",
+    "region_order": 0,
+    "region_summary": [
+      "西日を遮る枝を残しながら、絡み枝を取り除き、自然な枝ぶりを活かした剪定を行いました。"
+    ],
+    "region_title": "ヤマボウシの剪定",
+    "details": {
+      "yamaboushi": {
+        "photos": [
+          {
+            "src": "images/case-s-before.webp",
+            "alt": "神奈川県大和市 S様 ヤマボウシの剪定前",
+            "label": "BEFORE｜施工前"
+          },
+          {
+            "src": "images/case-s-after.webp",
+            "alt": "神奈川県大和市 S様 ヤマボウシの剪定後",
+            "label": "AFTER｜施工後"
+          }
+        ],
+        "paragraphs": [
+          "西日を遮る枝を残しながら、庭木を整えたいとのご依頼でした。",
+          "直接木に登り、日陰をつくる懐の枝を残しながら、骨格となる太い枝を切り戻しました。",
+          "西日を遮る役割を保つように心がけながら、全体の樹形を整えました。"
+        ],
+        "anchor": "case-s",
+        "heading": "施工事例① 西日を遮る枝を残した剪定"
+      }
+    },
+    "order": 90
+  },
+  {
+    "id": "yamaboushi-y",
+    "anchor": "works-yamaboushi-y",
+    "city": "大和市",
+    "region": "yamato",
+    "location": "神奈川県大和市 Y様",
+    "species": [
+      "ヤマボウシ"
+    ],
+    "species_slug": [
+      "yamaboushi"
+    ],
+    "title": "ヤマボウシの透かし剪定",
+    "description": [
+      "植栽当初の想定よりも樹木が大きく育ち、植樹桝を圧迫しているため、木を小さくしたいとのご要望でした。",
+      "一度に大きく切り詰めると樹木に負担がかかるため、枯れ枝や絡み枝などを取り除き、来春、懐に新芽が芽吹くよう透かし剪定を施しました。",
+      "今後は毎年少しずつ若い枝へ切り替え、枝が充実してきた段階で主幹を徐々に減らしながら、樹形をコンパクトに仕立てていきます。"
+    ],
+    "photos": [
+      {
+        "src": "images/yamato-y-yamaboushi-before.webp",
+        "alt": "大和市 Y様 大きく育ったヤマボウシの剪定前",
+        "label": "BEFORE｜施工前"
+      },
+      {
+        "src": "images/yamato-y-yamaboushi-after.webp",
+        "alt": "大和市 Y様 ヤマボウシの透かし剪定後",
+        "label": "AFTER｜施工後"
+      }
+    ],
+    "summary": "植栽当初の想定よりも樹木が大きく育ち、植樹桝を圧迫しているため、木を小さくしたいとのご要望でした。 一度に大きく切り詰めると樹木に負担がかかるため、枯れ枝や絡み枝などを取り除き、来春、懐に新芽が芽吹くよう透かし剪定を施しました。 今後は毎年少しずつ若い枝へ切り替え、枝が充実してきた段階で主幹を徐々に減らしながら、樹形をコンパクトに仕立てていきます。",
+    "region_order": 1,
+    "region_summary": [
+      "植栽当初の想定より大きく育ったヤマボウシの透かし剪定を行いました。一度に強く切り詰めるのではなく、若い枝への切り替えを図りながら、段階的に樹形をコンパクトにしていきます。"
+    ],
+    "region_title": "ヤマボウシの透かし剪定",
+    "details": {
+      "yamaboushi": {
+        "photos": [
+          {
+            "src": "images/yamato-y-yamaboushi-before.webp",
+            "alt": "神奈川県大和市 Y様 大きく育ったヤマボウシの剪定前",
+            "label": "BEFORE｜施工前"
+          },
+          {
+            "src": "images/yamato-y-yamaboushi-after.webp",
+            "alt": "神奈川県大和市 Y様 ヤマボウシの透かし剪定後",
+            "label": "AFTER｜施工後"
+          }
+        ],
+        "paragraphs": [
+          "植栽当初の想定よりも樹木が大きく育ち、植樹桝を圧迫しているため、木を小さくしたいとのご要望でした。",
+          "一度に大きく切り詰めると樹木に負担がかかるため、枯れ枝や絡み枝などを取り除き、来春、懐に新芽が芽吹くよう透かし剪定を施しました。",
+          "今後は毎年少しずつ若い枝へ切り替え、枝が充実してきた段階で主幹を徐々に減らしながら、樹形をコンパクトに仕立てていきます。"
+        ],
+        "anchor": "case-y",
+        "heading": "施工事例② 大きく育った樹木の透かし剪定"
+      }
+    },
+    "order": 100
+  },
+  {
+    "id": "konotegashiwa",
+    "anchor": "works-konotegashiwa",
+    "city": "大和市",
+    "region": "yamato",
+    "location": "神奈川県大和市 H様",
+    "species": [
+      "コノテガシワ"
+    ],
+    "species_slug": [
+      "konotegashiwa"
+    ],
+    "title": "コノテガシワの剪定",
+    "description": [
+      "木を小さくしたいとのご依頼でした。一度に強く切り戻すと枯れるおそれがあるため、今回は枝を透かして内側に光が届くようにしました。内側の芽の成長を促し、将来、段階的に小さくしていくための下準備です。"
+    ],
+    "photos": [
+      {
+        "src": "images/case-h-before.webp",
+        "alt": "神奈川県大和市 H様 コノテガシワの剪定前",
+        "label": "BEFORE｜施工前"
+      },
+      {
+        "src": "images/case-h-after.webp",
+        "alt": "神奈川県大和市 H様 コノテガシワの剪定後",
+        "label": "AFTER｜施工後"
+      }
+    ],
+    "summary": "木を小さくしたいとのご依頼でした。一度に強く切り戻すと枯れるおそれがあるため、今回は枝を透かして内側に光が届くようにしました。内側の芽の成長を促し、将来、段階的に小さくしていくための下準備です。",
+    "order": 110
+  },
+  {
+    "id": "yamato-h-kinmokusei",
+    "anchor": "works-kinmokusei",
+    "city": "大和市",
+    "region": "yamato",
+    "location": "神奈川県大和市 H様",
+    "species": [
+      "キンモクセイ"
+    ],
+    "species_slug": [
+      "kinmokusei"
+    ],
+    "title": "キンモクセイの剪定",
+    "description": [
+      "これまで刈込剪定で管理されていたキンモクセイを、自然な枝ぶりを活かした透かし剪定へと移行しました。",
+      "花が咲き終えた頃に、翌年の花芽がつく枝を活かしながら、来春、懐に新芽が芽吹くよう透かし剪定を施しました。"
+    ],
+    "photos": [
+      {
+        "label": "BEFORE｜施工前",
+        "src": "images/yamato-kinmokusei-before.jpg",
+        "alt": "大和市 H様邸 キンモクセイの剪定前"
+      },
+      {
+        "label": "AFTER｜施工後",
+        "src": "images/yamato-kinmokusei-After.jpg",
+        "alt": "大和市 H様邸 キンモクセイの透かし剪定後"
+      }
+    ],
+    "summary": "刈込剪定から自然剪定へ切り替え、翌年の花芽がつく枝を活かしながら、懐の芽吹きを促す透かし剪定を行いました。",
+    "request": "花を楽しみながら、樹形をコンパクトにしたいとのご依頼でした。",
+    "maintenance": [
+      "毎年少しずつ若い枝へ切り替え、樹木の若返りを図りながら、徐々にコンパクトな樹形へと仕立てていきます。",
+      "一度の剪定で完成させるのではなく、樹木の成長に合わせて長期的に管理していくことを大切にしています。"
+    ],
+    "region_order": 3,
+    "region_summary": [
+      "刈込剪定から自然剪定へ切り替え、翌年の花芽がつく枝を活かしながら、懐の芽吹きを促す透かし剪定を行いました。"
+    ],
+    "region_title": "キンモクセイの剪定",
+    "details": {
+      "kinmokusei": {
+        "photos": [
+          {
+            "src": "images/yamato-kinmokusei-before.jpg",
+            "alt": "大和市 H様邸 キンモクセイの剪定前",
+            "label": "BEFORE｜施工前"
+          },
+          {
+            "src": "images/yamato-kinmokusei-After.jpg",
+            "alt": "大和市 H様邸 キンモクセイの透かし剪定後",
+            "label": "AFTER｜施工後"
+          }
+        ],
+        "paragraphs": [
+          "花を楽しみながら、樹形をコンパクトにしたいとのご依頼でした。",
+          "これまで刈込剪定で管理されていたキンモクセイを、自然な枝ぶりを活かした透かし剪定へと移行しました。",
+          "花が咲き終えた頃に、翌年の花芽がつく枝を活かしながら、来春、懐に新芽が芽吹くよう透かし剪定を施しました。",
+          "毎年少しずつ若い枝へ切り替え、樹木の若返りを図りながら、徐々にコンパクトな樹形へと仕立てていきます。",
+          "一度の剪定で完成させるのではなく、樹木の成長に合わせて長期的に管理していくことを大切にしています。"
+        ]
+      }
+    },
+    "order": 120
+  },
+  {
+    "id": "juneberry",
+    "anchor": "works-juneberry",
+    "city": "綾瀬市",
+    "region": "ayase",
+    "location": "神奈川県綾瀬市 E様",
+    "species": [
+      "ジューンベリー"
+    ],
+    "species_slug": [
+      "juneberry"
+    ],
+    "title": "ジューンベリーの伐採・抜根",
+    "description": [
+      "管理が難しくなった庭木を撤去したいとのご依頼でした。ジューンベリーの伐採と、根を取り除く抜根作業を行いました。"
+    ],
+    "photos": [
+      {
+        "src": "images/20261210_081223.jpg",
+        "alt": "綾瀬市 ジューンベリーの伐採・抜根前",
+        "label": "BEFORE｜施工前"
+      },
+      {
+        "src": "images/20261210_122447.jpg",
+        "alt": "綾瀬市 ジューンベリーの伐採・抜根後",
+        "label": "AFTER｜施工後"
+      }
+    ],
+    "summary": "管理が難しくなった庭木を撤去したいとのご依頼でした。ジューンベリーの伐採と、根を取り除く抜根作業を行いました。",
+    "region_order": 0,
+    "region_summary": [
+      "管理が難しくなった庭木を撤去したいとのご依頼でした。ジューンベリーの伐採と、根を取り除く抜根作業を行いました。"
+    ],
+    "region_title": "ジューンベリーの伐採・抜根",
+    "order": 130
+  },
+  {
+    "id": "ayase-n-sakura",
+    "city": "綾瀬市",
+    "region": "ayase",
+    "location": "神奈川県綾瀬市 N様",
+    "species": [
+      "サクラ"
+    ],
+    "species_slug": [
+      "sakura"
+    ],
+    "title": "サクラの縮小剪定",
+    "request": "大きく育ったサクラの樹高を低くしてほしいとのご依頼でした。",
+    "summary": "翌年も花を楽しんでいただけるよう、花芽に配慮しながら縮小剪定を行いました。",
+    "description": [
+      "大きく伸びた枝を整理し、樹高を抑える縮小剪定を行いました。",
+      "翌年も花を楽しんでいただけるよう、花芽をできる限り残しながら、可能な位置まで切り戻しました。"
+    ],
+    "maintenance": [],
+    "photos": [
+      {
+        "label": "BEFORE｜施工前",
+        "src": "images/ayase-n-sakura-before.jpg",
+        "alt": "綾瀬市 N様邸 サクラの縮小剪定前"
+      },
+      {
+        "label": "AFTER｜施工後",
+        "src": "images/ayase-n-sakura-after.jpg",
+        "alt": "綾瀬市 N様邸 サクラの縮小剪定後"
+      }
+    ],
+    "anchor": "works-ayase-n-sakura",
+    "order": 140
+  },
+  {
+    "id": "ayase-n-kakinoki",
+    "city": "綾瀬市",
+    "region": "ayase",
+    "location": "神奈川県綾瀬市 N様",
+    "species": [
+      "カキノキ"
+    ],
+    "species_slug": [
+      "kakinoki"
+    ],
+    "title": "カキノキの縮小剪定",
+    "request": "大きく育ったカキノキの樹高を低くしてほしいとのご依頼でした。",
+    "summary": "翌年も実を楽しんでいただけるよう、実をつける枝に配慮しながら縮小剪定を行いました。",
+    "description": [
+      "上方へ大きく伸びた枝を整理し、樹高を抑える縮小剪定を行いました。",
+      "翌年の結実に配慮しながら、可能な位置まで枝を切り戻しました。"
+    ],
+    "maintenance": [],
+    "photos": [
+      {
+        "label": "BEFORE｜施工前",
+        "src": "images/ayase-n-kakinoki-before.jpg",
+        "alt": "綾瀬市 N様邸 カキノキの縮小剪定前"
+      },
+      {
+        "label": "AFTER｜施工後",
+        "src": "images/ayase-n-kakinoki-after.jpg",
+        "alt": "綾瀬市 N様邸 カキノキの縮小剪定後"
+      }
+    ],
+    "anchor": "works-ayase-n-kakinoki",
+    "order": 150
+  },
+  {
+    "id": "overhang",
+    "anchor": "works-overhang",
+    "city": "横浜市瀬谷区",
+    "region": "yokohama",
+    "location": "神奈川県横浜市瀬谷区 O様",
+    "species": [
+      "スダジイ",
+      "ツゲノキ",
+      "タブノキ"
+    ],
+    "species_slug": [
+      "sudajii",
+      "tsugenoki",
+      "tabunoki"
+    ],
+    "title": "越境枝剪定",
+    "description": [
+      "長年放置され、道路側へ大きく張り出した樹木の越境枝剪定を行いました。\n    道路の通行や周囲の設備に配慮しながら、敷地外へ伸びた枝を整理しました。",
+      "道路や隣接地への枝の張り出しでお困りの方も、お気軽にご相談ください。"
+    ],
+    "photos": [
+      {
+        "src": "images/seya-overhang-01.webp",
+        "alt": "横浜市瀬谷区 道路への越境枝剪定前",
+        "label": "BEFORE｜施工前"
+      },
+      {
+        "src": "images/seya-overhang-02.webp",
+        "alt": "横浜市瀬谷区 道路への越境枝剪定後",
+        "label": "AFTER｜施工後"
+      },
+      {
+        "src": "images/seya-overhang-03.webp",
+        "alt": "横浜市瀬谷区 越境枝剪定前 別角度",
+        "label": "BEFORE｜施工前（別角度）"
+      },
+      {
+        "src": "images/seya-overhang-04.webp",
+        "alt": "横浜市瀬谷区 越境枝剪定後 別角度",
+        "label": "AFTER｜施工後（別角度）"
+      }
+    ],
+    "summary": "長年放置され、道路側へ大きく張り出した樹木の越境枝剪定を行いました。\n    道路の通行や周囲の設備に配慮しながら、敷地外へ伸びた枝を整理しました。 道路や隣接地への枝の張り出しでお困りの方も、お気軽にご相談ください。",
+    "menu_label": "越境枝剪定",
+    "region_order": 0,
+    "region_summary": [
+      "長年放置され、道路側へ大きく張り出した樹木の越境枝剪定を行いました。",
+      "道路の通行や周囲の設備に配慮しながら、敷地外へ伸びた枝を整理しました。",
+      "道路や隣接地への枝の張り出しでお困りの方も、お気軽にご相談ください。"
+    ],
+    "region_title": "スダジイ・ツゲノキ・タブノキの越境枝剪定",
+    "order": 160
+  },
+  {
+    "id": "vacant",
+    "anchor": "works-vacant",
+    "city": "横浜市瀬谷区",
+    "region": "yokohama",
+    "location": "神奈川県横浜市瀬谷区 O様",
+    "species": [],
+    "species_slug": [],
+    "title": "空き地の草刈・伐採",
+    "description": [
+      "空き地の草刈と樹木の伐採を行いました。今回は搬出せず、刈草・枝木を敷地内に集積する作業まで対応しました。",
+      "草木が生い茂った空き地の管理も、お気軽にご相談ください。"
+    ],
+    "photos": [
+      {
+        "src": "images/20261121_130133-web.webp",
+        "alt": "空き地の草木の状況",
+        "label": "BEFORE | 草刈施工前"
+      },
+      {
+        "src": "images/20261124_102751-web.webp",
+        "alt": "空き地の草刈・伐採の作業状況",
+        "label": "AFTER | 草刈施工後"
+      },
+      {
+        "src": "images/20261124_102822-web.webp",
+        "alt": "空き地の草刈・伐採と敷地内への集積",
+        "label": "BEFORE | 伐採施工前"
+      },
+      {
+        "src": "images/20261125_103057-web.webp",
+        "alt": "空き地の草刈り・伐採の施工状況",
+        "label": "AFTER | 伐採施工後(指定された2本のみ)"
+      }
+    ],
+    "summary": "空き地の草刈と樹木の伐採を行いました。今回は搬出せず、刈草・枝木を敷地内に集積する作業まで対応しました。 草木が生い茂った空き地の管理も、お気軽にご相談ください。",
+    "menu_label": "空き地の草刈・伐採",
+    "region_order": 1,
+    "region_summary": [
+      "空き地の草刈と樹木の伐採を行いました。今回は搬出せず、刈草・枝木を敷地内に集積する作業まで対応しました。",
+      "草木が生い茂った空き地の管理も、お気軽にご相談ください。"
+    ],
+    "region_title": "空き地の草刈・伐採",
+    "order": 170
   }
 ]
