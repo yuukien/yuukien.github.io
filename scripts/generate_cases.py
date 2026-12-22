@@ -50,7 +50,6 @@ for name in ['草刈','伐採','抜根']:
   menu[name]=menu.pop(name)
 updates['index.html']=render(read('templates/pages/index.html'),MENU='\n'.join(f'<a href="#{e(a)}">{e(n)}</a>' for n,a in menu.items()),CASES='\n'.join(map(home,cases)))
 for region,cs in regions.items():updates[region+'.html']=render(read('templates/pages/'+region+'.html'),CASES='\n'.join(map(regional,sorted(cs,key=lambda c:c.get('region_order',1000+c.get('order',0))))))
-for slug,cs in groups.items():
 
 for slug,cs in groups.items():
  f=slug+'.html'; path='templates/pages/'+f; content='\n'.join(detail(c,slug) for c in cs); name=names[slug]
