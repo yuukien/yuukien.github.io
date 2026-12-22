@@ -30,5 +30,92 @@
       }
     ],
     "detail_url": "kinmokusei.html"
+  },
+  {
+    "id": "ayase-n-sakura",
+    "city": "綾瀬市",
+    "region": "ayase",
+    "location": "神奈川県綾瀬市 N様",
+    "species": ["サクラ"],
+    "species_slug": ["sakura"],
+    "title": "サクラの縮小剪定",
+    "request": "大きく育ったサクラの樹高を低くしてほしいとのご依頼でした。",
+    "summary": "翌年も花を楽しんでいただけるよう、花芽に配慮しながら縮小剪定を行いました。",
+    "description": [
+      "大きく伸びた枝を整理し、樹高を抑える縮小剪定を行いました。",
+      "翌年も花を楽しんでいただけるよう、花芽をできる限り残しながら、可能な位置まで切り戻しました。"
+    ],
+    "maintenance": [],
+    "photos": [
+      {
+        "label": "BEFORE｜施工前",
+        "src": "images/ayase-n-sakura-before.jpg",
+        "alt": "綾瀬市 N様邸 サクラの縮小剪定前"
+      },
+      {
+        "label": "AFTER｜施工後",
+        "src": "images/ayase-n-sakura-after.jpg",
+        "alt": "綾瀬市 N様邸 サクラの縮小剪定後"
+      }
+    ],
+    "detail_url": "sakura.html"
+  },
+  {
+    "id": "ayase-n-kakinoki",
+    "city": "綾瀬市",
+    "region": "ayase",
+    "location": "神奈川県綾瀬市 N様",
+    "species": ["カキノキ"],
+    "species_slug": ["kakinoki"],
+    "title": "カキノキの縮小剪定",
+    "request": "大きく育ったカキノキの樹高を低くしてほしいとのご依頼でした。",
+    "summary": "翌年も実を楽しんでいただけるよう、実をつける枝に配慮しながら縮小剪定を行いました。",
+    "description": [
+      "上方へ大きく伸びた枝を整理し、樹高を抑える縮小剪定を行いました。",
+      "翌年の結実に配慮しながら、可能な位置まで枝を切り戻しました。"
+    ],
+    "maintenance": [],
+    "photos": [
+      {
+        "label": "BEFORE｜施工前",
+        "src": "images/ayase-n-kakinoki-before.jpg",
+        "alt": "綾瀬市 N様邸 カキノキの縮小剪定前"
+      },
+      {
+        "label": "AFTER｜施工後",
+        "src": "images/ayase-n-kakinoki-after.jpg",
+        "alt": "綾瀬市 N様邸 カキノキの縮小剪定後"
+      }
+    ],
+    "detail_url": "kakinoki.html"
+  },
+  {
+    "id": "ayase-n-tsubaki",
+    "city": "綾瀬市",
+    "region": "ayase",
+    "location": "神奈川県綾瀬市 N様",
+    "species": ["ツバキ"],
+    "species_slug": ["tsubaki"],
+    "title": "ツバキの縮小剪定",
+    "request": "樹形を小さくし、室内への日当たりを確保してほしいとのご依頼でした。",
+    "summary": "長年の刈込剪定によって入り組んだ枝を整理し、花芽をできる限り残しながら、樹木の内側から整え直しました。",
+    "description": [
+      "長年の刈込剪定により、樹冠内部では枝が複雑に入り組んでいました。",
+      "枝の流れを乱す枝や枯れ枝を取り除き、花芽をできる限り残しながら、樹木の内側から枝の流れを整え直す縮小剪定を行いました。"
+    ],
+    "maintenance": [],
+    "photos": [
+      {
+        "label": "BEFORE｜施工前",
+        "src": "images/ayase-n-tsubaki-before.jpg",
+        "alt": "綾瀬市 N様邸 ツバキの縮小剪定前"
+      },
+      {
+        "label": "AFTER｜施工後",
+        "src": "images/ayase-n-tsubaki-after.jpg",
+        "alt": "綾瀬市 N様邸 ツバキの縮小剪定後"
+      }
+    ],
+    "detail_url": "tsubaki.html"
   }
 ]
