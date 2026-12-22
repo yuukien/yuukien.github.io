@@ -833,8 +833,8 @@
     "city": "横浜市瀬谷区",
     "region": "yokohama",
     "location": "神奈川県横浜市瀬谷区 O様",
-    "species": [],
-    "species_slug": [],
+        "species": ["草刈"],
+    "species_slug": ["kusakari"],
     "title": "空き地の草刈",
     "description": [
       "草が生い茂った空き地の草刈を行いました。",
