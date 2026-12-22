@@ -669,11 +669,13 @@
     "city": "綾瀬市",
     "region": "ayase",
     "location": "神奈川県綾瀬市 E様",
-    "species": [
-      "ジューンベリー"
+        "species": [
+      "ジューンベリー",
+      "抜根"
     ],
     "species_slug": [
-      "juneberry"
+      "juneberry",
+      "bakkon"
     ],
     "title": "ジューンベリーの伐採・抜根",
     "description": [
