@@ -266,7 +266,7 @@ menu = []
 for case in new_cases:
     species = "・".join(case["species"])
 
-        label = species（{case["city"]}）'
+    label = species
 
     menu.append(
         f'<a href="#works-{e(case["id"])}">'
