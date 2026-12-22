@@ -864,4 +864,72 @@
     "region_title": "空き地の草刈・伐採",
     "order": 170
   }
+,
+  {
+    "id": "zama-t-fuji",
+    "anchor": "works-zama-t-fuji",
+    "city": "座間市",
+    "region": "zama",
+    "location": "神奈川県座間市 T様",
+    "species": ["フジ"],
+    "species_slug": ["fuji"],
+    "title": "フジの剪定",
+    "description": [
+      "来年の花芽を残しつつ、伸びすぎたつるや混み合った枝を整理しました。",
+      "骨格となる枝を活かしながら、風通しと日当たりを改善し、来年も花を楽しめるよう剪定を行いました。"
+    ],
+    "summary": "来年の花芽を残しながら、伸びすぎたつるや混み合った枝を整理しました。",
+    "photos": [
+      {
+        "src": "images/zama-t-fuji-before.jpg",
+        "alt": "座間市 T様邸 フジの剪定前",
+        "label": "BEFORE｜施工前"
+      },
+      {
+        "src": "images/zama-t-fuji-after.jpg",
+        "alt": "座間市 T様邸 フジの剪定後",
+        "label": "AFTER｜施工後"
+      }
+    ],
+    "region_order": 2,
+    "region_title": "フジの剪定",
+    "region_summary": [
+      "来年の花芽を残しつつ、骨格となる枝を活かしながら、伸びすぎたつるや混み合った枝を整理しました。"
+    ],
+    "order": 180
+  },
+  {
+    "id": "zama-t-tsubaki",
+    "anchor": "works-zama-t-tsubaki",
+    "city": "座間市",
+    "region": "zama",
+    "location": "神奈川県座間市 T様",
+    "species": ["ツバキ"],
+    "species_slug": ["tsubaki"],
+    "title": "ツバキの剪定",
+    "description": [
+      "来年の花芽を残しつつ、大きくなりすぎた樹形をコンパクトに整えました。",
+      "混み合った枝を間引き、樹冠内部まで光と風が入るよう透かし剪定を行いました。",
+      "花を楽しみながら、風通しを改善することでチャドクガなどの害虫対策にも配慮しています。"
+    ],
+    "summary": "来年の花芽を残しながら、樹形をコンパクトに整える透かし剪定を行いました。",
+    "photos": [
+      {
+        "src": "images/zama-t-tsubaki-before.jpg",
+        "alt": "座間市 T様邸 ツバキの剪定前",
+        "label": "BEFORE｜施工前"
+      },
+      {
+        "src": "images/zama-t-tsubaki-after.jpg",
+        "alt": "座間市 T様邸 ツバキの透かし剪定後",
+        "label": "AFTER｜施工後"
+      }
+    ],
+    "region_order": 3,
+    "region_title": "ツバキの剪定",
+    "region_summary": [
+      "来年の花芽を残しつつ、樹形をコンパクトに整え、樹冠内部まで光と風が入るよう透かし剪定を行いました。"
+    ],
+    "order": 190
+  }
 ]
