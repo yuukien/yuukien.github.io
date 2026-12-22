@@ -34,6 +34,9 @@ for c in cases:
  for name,slug in zip(c['species'],c['species_slug']):
   assert re.fullmatch('[a-z0-9-]+',slug);assert names.get(slug,name)==name;names[slug]=name;groups[slug].append(c)
  for name in ([c['menu_label']] if c.get('menu_label') else c['species']):menu.setdefault(name,anchor)
+for name in ['草刈','伐採','抜根']:
+ if name in menu:
+  menu[name]=menu.pop(name)
 updates['index.html']=render(read('templates/pages/index.html'),MENU='\n'.join(f'<a href="#{e(a)}">{e(n)}</a>' for n,a in menu.items()),CASES='\n'.join(map(home,cases)))
 for region,cs in regions.items():updates[region+'.html']=render(read('templates/pages/'+region+'.html'),CASES='\n'.join(map(regional,sorted(cs,key=lambda c:c.get('region_order',1000+c.get('order',0))))))
 for slug,cs in groups.items():
