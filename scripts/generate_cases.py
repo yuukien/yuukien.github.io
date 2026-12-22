@@ -266,7 +266,9 @@ menu = []
 for case in new_cases:
     species = "・".join(case["species"])
 
-    label = species
+    label = species    
+    if species == "ツバキ":
+        continue
 
     menu.append(
         f'<a href="#works-{e(case["id"])}">'
