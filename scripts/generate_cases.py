@@ -26,7 +26,7 @@ def detail(c,slug):
  d=c.get('details',{}).get(slug,{}); shared=len(c['species'])>1 and not d.get('photos'); heading=d.get('heading',c['city']+'｜'+c['title']); anchor=d.get('anchor','case-'+c['id']); return f'<section id="{e(anchor)}"><h2>{e(heading)}</h2>'+ps([c['location']])+photos(d.get('photos',c['photos']),shared=shared)+'<h3>施工内容</h3>'+ps(d.get('paragraphs',body(c)))+f'<p><a class="back" href="/{e(c["region"])}.html">{e(c["city"])}のその他の施工事例を見る →</a></p></section>'
 def render(t,**values):
  return re.sub(r'\{\{([A-Z_]+)\}\}',lambda m:values[m[1]],t)
-cases=sorted(json.loads(read('data/cases.json')),key=lambda c:c.get('order',999999)); ids=set(); anchors=set(); groups=defaultdict(list); regions=defaultdict(list); names={}; menu={}; updates={}
+cases=sorted(json.loads(read('data/cases.json')),key=lambda c:(not bool(c['species']),c.get('order',999999))); ids=set(); anchors=set(); groups=defaultdict(list); regions=defaultdict(list); names={}; menu={}; updates={}
 for c in cases:
  assert c['id'] not in ids;ids.add(c['id']);anchor=c.get('anchor','works-'+c['id']);assert anchor not in anchors;anchors.add(anchor)
  assert len(c['species'])==len(c['species_slug']);assert c['region'] in ['yamato','zama','ayase','yokohama'];regions[c['region']].append(c)
