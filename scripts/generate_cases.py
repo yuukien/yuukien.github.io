@@ -51,12 +51,13 @@ for name in ['草刈','伐採','抜根']:
 updates['index.html']=render(read('templates/pages/index.html'),MENU='\n'.join(f'<a href="#{e(a)}">{e(n)}</a>' for n,a in menu.items()),CASES='\n'.join(map(home,cases)))
 for region,cs in regions.items():updates[region+'.html']=render(read('templates/pages/'+region+'.html'),CASES='\n'.join(map(regional,sorted(cs,key=lambda c:c.get('region_order',1000+c.get('order',0))))))
 for slug,cs in groups.items():
- f=slug+'.html'; path='templates/pages/'+f; 
+
 for slug,cs in groups.items():
  f=slug+'.html'; path='templates/pages/'+f; content='\n'.join(detail(c,slug) for c in cs); name=names[slug]
- if (ROOT/path).exists():updates[f]=render(read(path),CASES=content)
+ if (ROOT/path).exists():updates[f]=render(read(path),CASES=content,SPECIES_INFO=species_info(slug))
  else:
   title=name+'の施工事例｜庭師 優樹園';updates[f]=render(read('templates/species.html'),TITLE=e(title),DESCRIPTION=e(name+'の施工事例を写真とともにご紹介します。'),CANONICAL=e(BASE+f),OG_IMAGE=e(BASE+cs[0]['photos'][-1]['src']),SPECIES=e(name),HEADING=e(name+'の施工事例'),CASES=content,SPECIES_INFO=species_info(slug))
+
 
 ns='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',ns);root=ET.Element('{'+ns+'}urlset')
 for f in sorted(updates):ET.SubElement(ET.SubElement(root,'{'+ns+'}url'),'{'+ns+'}loc').text=BASE+('' if f=='index.html' else f)
