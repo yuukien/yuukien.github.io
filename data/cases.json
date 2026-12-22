@@ -289,11 +289,13 @@
     "city": "綾瀬市",
     "region": "ayase",
     "location": "神奈川県綾瀬市 E様",
-    "species": [
-      "ハナミズキ"
+        "species": [
+      "ハナミズキ",
+      "抜根"
     ],
     "species_slug": [
-      "hanamizuki"
+      "hanamizuki",
+      "bakkon"
     ],
     "title": "枯損木の伐採・抜根",
     "description": [
