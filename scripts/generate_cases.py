@@ -43,9 +43,24 @@ def species_seo(name,slug):
   description=name+'の特徴や開花・結実時期、病害虫、剪定時期と注意点を施工事例とともにご紹介します。神奈川県大和市を中心に庭木の剪定を承ります。'
  return title,description
 
+
 def render(t,**values):
  values.setdefault('SPECIES_INFO','')
- return re.sub(r'\{\{([A-Z_]+)\}\}',lambda m:values[m[1]],t)
+ t=re.sub(r'\{\{([A-Z_]+)\}\}',lambda m:values[m[1]],t)
+ if 'TITLE' in values and 'DESCRIPTION' in values:
+  def update_head(m):
+   head=m[0]
+   head=re.sub(r'<title\b[^>]*>.*?</title>',lambda _: '<title>'+values['TITLE']+'</title>',head,flags=re.I|re.S)
+   def update_meta(tag):
+    s=tag[0]
+    for key,value in [('description',values['DESCRIPTION']),('og:title',values['TITLE']),('og:description',values['DESCRIPTION'])]:
+     if re.search(r'\b(?:name|property)\s*=\s*["\']'+re.escape(key)+r'["\']',s,re.I):
+      return re.sub(r'(\bcontent\s*=\s*)(["\'])(.*?)\2',lambda a:a[1]+a[2]+value+a[2],s,flags=re.I|re.S)
+    return s
+   return re.sub(r'<meta\b[^>]*>',update_meta,head,flags=re.I)
+  t=re.sub(r'<head\b[^>]*>.*?</head>',update_head,t,flags=re.I|re.S)
+ return t
+
 
 cases=sorted(json.loads(read('data/cases.json')),key=lambda c:(not bool(c['species']),c.get('order',999999))); ids=set(); anchors=set(); groups=defaultdict(list); regions=defaultdict(list); names={}; menu={}; updates={}
 for c in cases:
