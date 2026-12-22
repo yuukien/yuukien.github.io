@@ -948,5 +948,50 @@
       "来年の花芽を残しつつ、樹形をコンパクトに整え、樹冠内部まで光と風が入るよう透かし剪定を行いました。"
     ],
     "order": 190
+    },
+  {
+    "id": "yamato-b-kusakari",
+    "anchor": "works-yamato-b-kusakari",
+    "city": "大和市",
+    "region": "yamato",
+    "location": "神奈川県大和市 B様",
+    "species": ["草刈"],
+    "species_slug": ["kusakari"],
+    "title": "建物周辺の草刈",
+    "description": [
+      "建物周辺に繁茂した雑草の機械による草刈を行いました。",
+      "建物と隣地の間の狭い通路や、室外機・配管周辺など、設備を傷つけないよう注意しながら、細かな箇所まで丁寧に作業を行いました。",
+      "定期的な草刈により、建物周辺の美観維持や害虫の発生抑制につながります。"
+    ],
+    "summary": "建物周辺や狭い通路に繁茂した雑草の草刈を行いました。",
+    "photos": [
+      {
+        "src": "images/yamato-b-kusakari-before-1.jpg",
+        "alt": "大和市 B様邸 草刈施工前",
+        "label": "BEFORE | 施工前"
+      },
+      {
+        "src": "images/yamato-b-kusakari-after-1.jpg",
+        "alt": "大和市 B様邸 草刈施工後",
+        "label": "AFTER | 施工後"
+      },
+      {
+        "src": "images/yamato-b-kusakari-before-2.jpg",
+        "alt": "大和市 B様邸 建物周辺の草刈施工前",
+        "label": "BEFORE | 施工前"
+      },
+      {
+        "src": "images/yamato-b-kusakari-after-2.jpg",
+        "alt": "大和市 B様邸 建物周辺の草刈施工後",
+        "label": "AFTER | 施工後"
+      }
+    ],
+    "menu_label": "草刈",
+    "region_order": 99,
+    "region_title": "建物周辺の草刈",
+    "region_summary": [
+      "建物周辺や狭い通路に繁茂した雑草を、周辺設備に配慮しながら丁寧に刈り取りました。"
+    ],
+    "order": 200
   }
 ]
