@@ -101,5 +101,6 @@ for slug,cs in groups.items():
 ns='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',ns);root=ET.Element('{'+ns+'}urlset')
 for f in sorted(updates):ET.SubElement(ET.SubElement(root,'{'+ns+'}url'),'{'+ns+'}loc').text=BASE+('' if f=='index.html' else f)
 ET.indent(root);updates['sitemap.xml']='<?xml version="1.0" encoding="UTF-8"?>\n'+ET.tostring(root,encoding='unicode')+'\n'
+updates['sitemap.txt']='\n'.join(BASE+('' if f=='index.html' else f) for f in sorted(updates) if f.endswith('.html'))+'\n'
 for f,s in updates.items(): (ROOT/f).write_text(s,encoding='utf-8')
 print(f'{len(cases)} cases, {len(groups)} species, {len(regions)} regions generated')
