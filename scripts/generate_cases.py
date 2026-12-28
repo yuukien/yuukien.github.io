@@ -97,6 +97,20 @@ for slug,cs in groups.items():
  )
 
 
+# Google Analytics
+GA_TAG = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-QXXBK0WNQK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QXXBK0WNQK');
+</script>
+"""
+
+for f in updates:
+    if f.endswith('.html') and 'G-QXXBK0WNQK' not in updates[f]:
+        updates[f] = re.sub(r'(<head\b[^>]*>)', lambda m: m[0] + '\n' + GA_TAG, updates[f], count=1, flags=re.I)
+
 
 ns='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',ns);root=ET.Element('{'+ns+'}urlset')
 for f in sorted(updates):ET.SubElement(ET.SubElement(root,'{'+ns+'}url'),'{'+ns+'}loc').text=BASE+('' if f=='index.html' else f)
