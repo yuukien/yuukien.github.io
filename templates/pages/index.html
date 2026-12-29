@@ -246,7 +246,53 @@ onsubmit="let total=0;for(const input of this.querySelectorAll('input[type=file]
   <p class="form-help">写真はJPEG・PNG形式で、３枚合計10MBまで添付できます。複数の樹木がある場合は、それぞれの樹高をご依頼内容にお書きください。</p>
   <p class="form-help">入力内容と写真は、外部のフォーム受付サービス「FormSubmit」を経由して優樹園へ届きます。お預かりした情報は、お問い合わせへの対応・お見積もり・施工の連絡に使用します。</p>
 
-  <button type="submit">この内容で送信する</button>
+  <input type="hidden" name="_next" value="https://yuukien.github.io/thanks.html">
+
+<button type="submit">この内容で送信する</button>
+
+<p id="submit-status" role="status" aria-live="polite" hidden
+style="text-align:center;color:#214733;font-weight:bold;padding:12px;">
+</p>
+
+<script>
+(function(){
+  const form = document.getElementById('estimate');
+  const button = form.querySelector('button[type="submit"]');
+  const status = document.getElementById('submit-status');
+  let sending = false;
+  let timer;
+
+  form.addEventListener('submit',function(event){
+    if(event.defaultPrevented)return;
+
+    if(sending){
+      event.preventDefault();
+      return;
+    }
+
+    sending = true;
+    button.disabled = true;
+    button.textContent = '送信中です…';
+    button.style.opacity = '0.6';
+
+    status.hidden = false;
+    status.textContent = '送信処理中です。画面を閉じずにお待ちください。';
+
+    timer = setTimeout(function(){
+      status.textContent = '送信処理に時間がかかっています。重複送信を避けるため、再送信せずお待ちください。';
+    },30000);
+  });
+
+  window.addEventListener('pageshow',function(){
+    clearTimeout(timer);
+    sending = false;
+    button.disabled = false;
+    button.textContent = 'この内容で送信する';
+    button.style.opacity = '1';
+    status.hidden = true;
+  });
+})();
+</script>
 </form><div id="links" style="margin-top:40px;scroll-margin-top:110px;">
   <h3 style="text-align:center;color:#fff;font-size:24px;margin:0 0 20px;">リンク</h3>
 <div class="social-links"><a aria-label="優樹園のGoogleマップを開く" href="https://maps.app.goo.gl/DNzvraUWaEuAJwnY8?g_st=ac" rel="noopener noreferrer" target="_blank">📍 Googleマップ</a><a aria-label="優樹園のInstagramを開く" href="https://www.instagram.com/yuukien_284" rel="noopener noreferrer" target="_blank">◎ Instagram</a></div>
