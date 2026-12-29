@@ -1002,4 +1002,50 @@
     ],
     "order": 200
   }
+,
+  {
+    "id": "nagano-shirakashi",
+    "anchor": "works-nagano-shirakashi",
+    "city": "長野県",
+    "region": "travel",
+    "location": "長野県（出張施工）",
+    "species": ["シラカシ"],
+    "species_slug": ["shirakashi"],
+    "title": "シラカシの剪定（出張施工）",
+    "request": "大きく育ったシラカシを小さくしてほしいとのご依頼でした。",
+    "description": [
+      "一度に大きく切り詰めるのではなく、木の負担を考えながら、今後必要となる枝を選んで剪定しました。",
+      "木の内側まで光が届くように枝を整理し、新しい枝の成長を促します。",
+      "今回は、これから少しずつ木を小さく整えていくための前準備となる剪定です。",
+      "久しぶりの大きさに、気合いが入りました。"
+    ],
+    "photos": [
+      {
+        "src": "images/nagano-shirakashi-before-1.webp",
+        "alt": "長野県 シラカシの剪定前",
+        "label": "BEFORE｜施工前"
+      },
+      {
+        "src": "images/nagano-shirakashi-after-1.webp",
+        "alt": "長野県 シラカシの剪定後",
+        "label": "AFTER｜施工後"
+      },
+      {
+        "src": "images/nagano-shirakashi-before-2.webp",
+        "alt": "長野県 シラカシの剪定前 別角度",
+        "label": "BEFORE｜施工前（別角度）"
+      },
+      {
+        "src": "images/nagano-shirakashi-after-2.webp",
+        "alt": "長野県 シラカシの剪定後 別角度",
+        "label": "AFTER｜施工後（別角度）"
+      },
+      {
+        "src": "images/nagano-shirakashi-after-3.webp",
+        "alt": "長野県の山並みを背景にしたシラカシの剪定後",
+        "label": "AFTER｜施工後（別角度）"
+      }
+    ],
+    "order": 201
+  }
 ]
