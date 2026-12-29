@@ -33,7 +33,17 @@ def detail(c,slug):
  shared=len(c['species'])>1 and not d.get('photos')
  heading=d.get('heading',c['city']+'｜'+c['title'])
  anchor=d.get('anchor','case-'+c['id'])
- return f'<section id="{e(anchor)}"><h2>{e(heading)}</h2>'+ps([c['location']])+photos(d.get('photos',c['photos']),shared=shared)+'<h3>施工内容</h3>'+ps(d.get('paragraphs',body(c)))+f'<p><a class="back" href="/{e(c["region"])}.html">{e(c["city"])}のその他の施工事例を見る →</a></p></section>'
+ back_url='/'+c['region']+'.html'
+ back_text=c['city']+'のその他の施工事例を見る'
+
+ if c['region']=='travel':
+  back_text='出張施工事例を見る'
+
+ if slug=='travel':
+  back_url='/#works'
+  back_text='その他の施工事例を見る'
+
+ return f'<section id="{e(anchor)}"><h2>{e(heading)}</h2>'+ps([c['location']])+photos(d.get('photos',c['photos']),shared=shared)+'<h3>施工内容</h3>'+ps(d.get('paragraphs',body(c)))+f'<p><a class="back" href="{e(back_url)}">{e(back_text)} →</a></p></section>'
 
 def species_info(slug):
  path=ROOT/'data/species.json'
@@ -45,9 +55,15 @@ def species_info(slug):
  )
 
 def species_seo(name,slug):
- if slug=='sentei':
+ if slug=='travel':
+  title='出張施工事例｜庭師 優樹園'
+  description='神奈川県大和市を拠点とする優樹園の出張施工事例をご紹介します。通常の対応エリアとは別の施工実績です。'
+ elif slug=='sentei':
   title='大和市・座間市・綾瀬市の庭木剪定・高木剪定の施工事例｜庭師 優樹園'
-  description='神奈川県大和市の植木屋・優樹園による庭木剪定、高木剪定、透かし剪定、縮小剪定の施工事例をご紹介します。大和市・座間市・綾瀬市・横浜市瀬谷区を中心に対応しております。'
+  description='神奈川県大和市の植木屋・優樹園による庭木剪定、高木剪定、透かし剪定、縮小剪定などの施工事例をご紹介します。大和市・座間市・綾瀬市・横浜市瀬谷区を中心に対応しております。'
+ elif slug=='shirakashi':
+  title='シラカシの剪定・高木剪定の施工事例｜庭師 優樹園'
+  description='シラカシの剪定施工事例を写真とともにご紹介します。木の将来の成長を見据えた剪定を行う神奈川県大和市の庭師・優樹園です。'
  elif slug in ['bassai','bakkon','kusakari']:
   title=name+'の施工事例｜大和市・庭師 優樹園'
   description=name+'の施工事例を写真とともにご紹介します。神奈川県大和市を中心に、座間市・綾瀬市などで庭のお手入れを承ります。'
@@ -89,15 +105,18 @@ for c in cases:
  assert anchor not in anchors
  anchors.add(anchor)
  assert len(c['species'])==len(c['species_slug'])
- assert c['region'] in ['yamato','zama','ayase','yokohama']
+ assert c['region'] in ['yamato','zama','ayase','yokohama','travel']
  regions[c['region']].append(c)
+
  for p in c['photos']+[p for d in c.get('details',{}).values() for p in d.get('photos',[])]:
   assert (ROOT/p['src']).is_file(),p['src']
+
  for name,slug in zip(c['species'],c['species_slug']):
   assert re.fullmatch('[a-z0-9-]+',slug)
   assert names.get(slug,name)==name
   names[slug]=name
   groups[slug].append(c)
+
  for name in ([c['menu_label']] if c.get('menu_label') else c['species']):
   menu.setdefault(name,anchor)
 
@@ -129,6 +148,12 @@ for name,slug in [('草刈','kusakari'),('伐採','bassai'),('抜根','bakkon')]
  if slug in groups:
   menu_parts.append(f'<a href="/{slug}.html">{e(name)}</a>')
 
+# 出張施工は通常の地域別ページとは分ける
+if regions.get('travel'):
+ groups['travel']=regions.pop('travel')
+ names['travel']='出張'
+ menu_parts.append('<a href="/travel.html">出張施工事例</a>')
+
 updates['index.html']=render(
  read('templates/pages/index.html'),
  MENU='\n'.join(menu_parts),
@@ -149,6 +174,9 @@ for slug,cs in groups.items():
  if slug=='sentei':
   content='<p>神奈川県大和市を拠点とする庭師・優樹園の庭木剪定、高木剪定、透かし剪定、縮小剪定などの施工事例をご紹介します。</p>'+content
 
+ if slug=='travel':
+  content='<p>通常の対応エリアとは別に、これまでの出張施工の実績をご紹介します。</p>'+content
+
  name=names[slug]
  title,description=species_seo(name,slug)
  template=path if (ROOT/path).exists() else 'templates/species.html'
@@ -160,10 +188,13 @@ for slug,cs in groups.items():
   CANONICAL=e(BASE+f),
   OG_IMAGE=e(BASE+cs[0]['photos'][-1]['src']),
   SPECIES=e(name),
-  HEADING=e(name+'の施工事例'),
+  HEADING=e('出張施工事例' if slug=='travel' else name+'の施工事例'),
   CASES=content,
   SPECIES_INFO=species_info(slug)
  )
+
+ if slug=='travel':
+  updates[f]=updates[f].replace('出張の施工事例','出張施工事例').replace('出張・庭木のお手入れのご相談','庭木のお手入れのご相談')
 
 # Google Analytics
 GA_TAG = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-QXXBK0WNQK"></script>
