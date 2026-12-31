@@ -203,6 +203,20 @@ GA_TAG = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-QXX
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-QXXBK0WNQK');
+document.addEventListener('click', function(event) {
+  const link = event.target.closest('a[href]');
+  if (!link) return;
+
+  const href = link.getAttribute('href');
+
+  if (href.startsWith('tel:')) {
+    gtag('event', 'phone_click');
+  }
+
+  if (href.includes('lin.ee/') || href.includes('line.me/')) {
+    gtag('event', 'line_click');
+  }
+});
 </script>
 """
 
